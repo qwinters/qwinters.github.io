@@ -1,7 +1,7 @@
 +++
 title = 'Tech Setup for 2027 - Infrastructure'
-date = 2026-11-01
-draft = false
+date = 2026-12-07
+draft = true
 +++
 
 ## Where I'm at
