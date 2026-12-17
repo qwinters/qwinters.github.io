@@ -1,5 +1,5 @@
 +++
-title = 'Tech Setup for 2027 - Infrastructure'
+title = 'tech setup for 2027 - infrastructure'
 date = 2026-12-07
 draft = false
 +++
@@ -19,11 +19,11 @@ stuff i have @ home that i use often/sometimes take w/ me for specialist things:
 - ipad mini w/ apple pencil: i use this for basic note taking and as a way to use climbing/yoga/similar apps w/o having 2 have an iphone (which is much more distracting) with me. 
 - dji mic 3 + dji osmo 7p gimbal + dji osmo nano: i have these to record climbing & street magic. the gimbal pairs well w/ the iphone but i want to move away from using those. so far i've used the nano only once for climbing and found that it was really hard b/c there's no zoom function 
 - macbook pro: self-explanatory
-- airpods: self-explanatory but worth noting that i havent found anything nearly as good as airpods for noise canceling during phone calls
+- airpods: self-explanatory but worth noting that i haven't found anything nearly as good as airpods for noise canceling during phone calls
 
 
 stuff i have @ home, but rarely use
-- apple watch: i was using this as a phone replacement but stopped when i couldnt find a good solution for whatsapp access & it was just getting too much of a nuisance to carry my phone around in an anti-phone-use box
+- apple watch: i was using this as a phone replacement but stopped when i couldn't find a good solution for whatsapp access & it was just getting too much of a nuisance to carry my phone around in an anti-phone-use box
 - kindle: i use this for reading for pleasure. i like the format of an e-ink device but tbh i also try to read physical books when i can find those. physical books just have a certain feel to them
 
 ### software i use
@@ -38,7 +38,7 @@ for general communication
 
 for productivity: 
 - claude: tbh was an ai skeptic for a while but claude is really helpful if u know how to use it & also i don't think it's going to cause the end of the world [the end of the world will be b/c politicians r not good @ their jobs]
-- [things3](https://culturedcode.com/things/): just the nicest way to track todos and projects on mac. theres some missing collaboration features, but i dont care 2 much about them rn. otherwise probably the best ui/ux of any software ive ever used
+- [things3](https://culturedcode.com/things/): just the nicest way to track todos and projects on mac. theres some missing collaboration features, but i don't care too much about them rn. otherwise probably the best ui/ux of any software ive ever used
 - apple notes: i have a lot of legacy notes in here & use it for quickly jotting things down
 - visual studio code: my current coding environment of choice. used to do a lot of neovim hackery but theres definitely a point when u spend too much time working on optimizing neovim & not enough time actually doing anything productive
 - dropbox + libre office (offline)/microsoft office (in browser): been slowly de-googling and currently find this a really nice replacement for drive
@@ -67,8 +67,8 @@ for social media (dis-)use:
 somethings i definitely want 2 do:
 - remove everything from my iphone other than apps for magic tricks & imessage for magic gigs
 - get a proper setup for recording w/o an iphone & make sure it works well both 4 recording magic & recording climbing
-- get a proper 2fa backup that doesnt rely on iphone
-- setup my macbook pro as more like a desktop and switch 2 having that + an ipad pro or something similar for on the go computing. most stuff i need to do doesnt need a full mbp to do in the moment & i get less distracted on an ipad working
+- get a proper 2fa backup that doesn't rely on iphone
+- setup my macbook pro as more like a desktop and switch 2 having that + an ipad pro or something similar for on the go computing. most stuff i need to do doesn't need a full mbp to do in the moment & i get less distracted on an ipad working
 - selling/donating my unused tech like apple watch (& maybe kindle tho i kinda wanna just read more to justify having it)
 - start figuring out how to use things like github codespaces so i can code from an ipad
 - look into hosting ai agents on a headless machine so that i can do lots of convenient things w/o having to worry about potential security risks
