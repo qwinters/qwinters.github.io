@@ -62,9 +62,45 @@ blockquote { margin: 1.5rem 0; padding-left: 1rem; border-left: 3px solid var(--
   border-top: 1px solid var(--rule);
   color: var(--muted); font-size: 0.85rem;
 }
-.site-footer a { color: inherit; }
 
+.sidebyside {
+  display: flex;
+  gap: 1.5rem;
+  align-items: flex-start;
+  margin: 1.5rem 0;
+}
+
+.sidebyside-text {
+  flex: 1;
+}
+
+.sidebyside-img {
+  flex: 0 0 40%;
+}
+
+.sidebyside-img img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.sidebyside.img-left {
+  flex-direction: row-reverse;
+}
+
+@media (max-width: 600px) {
+
+  .sidebyside,
+  .sidebyside.img-left {
+    flex-direction: column;
+  }
+
+  .sidebyside-img {
+    width: 100%;
+  }
+}
+/* 
 @media (max-width: 30rem) {
   .posts li { flex-direction: column; gap: 0; }
   .posts time { flex: none; font-size: 0.85rem; }
-}
+} */

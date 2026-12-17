@@ -1,0 +1,8 @@
+<div class="sidebyside{{ if eq (.Get " side") "left" }} img-left{{ end }}">
+    <div class="sidebyside-text">
+        {{ .Page.RenderString (dict "display" "block") .Inner }}
+    </div>
+    <div class="sidebyside-img">
+        {{ .Page.RenderString (printf "![%s](%s)" (.Get "alt") (.Get "src")) }}
+    </div>
+</div>
